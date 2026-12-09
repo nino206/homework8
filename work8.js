@@ -48,8 +48,15 @@
 
    // fruits მასივის თავში დაამატე Grapes და ბოლოში Pineapples
 
- let fruits=["Apple","Banana","Orange"];
-   fruits.unshift ("Grepes");
-   fruits.push ("Pineapples");
-    console.log(fruits);
+ //let fruits=["Apple","Banana","Orange"];
+  // fruits.unshift ("Grepes");
+   //fruits.push ("Pineapples");
+   // console.log(fruits);
+
+    // დაბეჭდეთ 1-დან 34-მდე რიცხვების ჯამი
+    let total=0
+for (let i=1;i<34;i++) {
+   total=total+i;
+}
+console.log (total)
    
