@@ -24,16 +24,32 @@
 //console.log(person.firstname,person.lastname)
 
 //დაბეჭდე ბონუსი,თუ ხელფასი არის 1000- ბონუსი ხელფასის 20%,თუ ხელფასი არის 1000-დან 2000-მდე ბონუსი ხელფასის 10%,თუ ხელფასი არის 2000-დან 5000-მდე ბონუსი ხელფასის 5%,თუ ხელფასი არის 5000-ზე მეტი ბონუსი ხელფასის 0%
-const salary=1000
-if(salary===1000){
-   console.log("bonus:",salary*20/100)
-   }
-   else if(salary>1000&&salary<2000){
-   console.log("bonus:",salary*10/100)
-   }
-   else if(salary>=2000&&salary<5000){
-   console.log("bonus:",salary*5/100)
-   }
-   else {
-console.log("bonus:",salary*0/100)
-   }
+//const salary=1000
+//if(salary===1000){
+  // console.log("bonus:",salary*20/100)
+  // }
+  // else if(salary>1000&&salary<2000){
+   //console.log("bonus:",salary*10/100)
+  // }
+  // else if(salary>=2000&&salary<5000){
+  // console.log("bonus:",salary*5/100)
+  // }
+  // else {
+//console.log("bonus:",salary*0/100)
+  // }
+
+  // დაწერე მასივი fruits ელემენტებით "Apple","Banana","orange".დაბეჭდე მასივის თითოეული წევრი.
+
+  //let fruits=["Apple","Banana","Orange"]
+  // for (let index =0;index<fruits.length;index ++){
+     // console.log(fruits[index])
+
+  // }
+
+   // fruits მასივის თავში დაამატე Grapes და ბოლოში Pineapples
+
+ let fruits=["Apple","Banana","Orange"];
+   fruits.unshift ("Grepes");
+   fruits.push ("Pineapples");
+    console.log(fruits);
+   
