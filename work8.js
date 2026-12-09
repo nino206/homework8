@@ -16,9 +16,24 @@
 //}
 //console.log(total)
 //გამოაცხადე ობიექტი person, რომელსაც ექნება firsname,lastname,age და დაბეჭდე person-ის სახელი (სახელი და გვარი)
-let person={
-    firstname:"NINO",
-    lastname:"MUMLADZE",
-    age:"38",
-}
-console.log(person.firstname,person.lastname)
+//let person={
+   // firstname:"NINO",
+    //lastname:"MUMLADZE",
+   // age:"38",
+//}
+//console.log(person.firstname,person.lastname)
+
+//დაბეჭდე ბონუსი,თუ ხელფასი არის 1000- ბონუსი ხელფასის 20%,თუ ხელფასი არის 1000-დან 2000-მდე ბონუსი ხელფასის 10%,თუ ხელფასი არის 2000-დან 5000-მდე ბონუსი ხელფასის 5%,თუ ხელფასი არის 5000-ზე მეტი ბონუსი ხელფასის 0%
+const salary=1000
+if(salary===1000){
+   console.log("bonus:",salary*20/100)
+   }
+   else if(salary>1000&&salary<2000){
+   console.log("bonus:",salary*10/100)
+   }
+   else if(salary>=2000&&salary<5000){
+   console.log("bonus:",salary*5/100)
+   }
+   else {
+console.log("bonus:",salary*0/100)
+   }
